@@ -4,7 +4,7 @@ using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace firstAgent;
+namespace RevuNetAI;
 
 public class GithubService
 {
@@ -16,7 +16,7 @@ public class GithubService
 
         if (!_httpClient.DefaultRequestHeaders.UserAgent.Any())
         {
-            _httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("firstAgent/1.0");
+            _httpClient.DefaultRequestHeaders.UserAgent.ParseAdd("RevuNetAI/1.0");
         }
     }
 

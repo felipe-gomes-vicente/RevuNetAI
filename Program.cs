@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Threading.Tasks;
 using DotNetEnv;
-using firstAgent;
+using RevuNetAI;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
@@ -53,7 +53,7 @@ var githubService = serviceProvider.GetRequiredService<GithubService>();
 var geminiService = serviceProvider.GetRequiredService<GeminiService>();
 var docxReportService = serviceProvider.GetRequiredService<DocxReportService>();
 
-Console.WriteLine("🤖 Bem-vindo ao firstAgent - Agente de IA para revisão de código C# e .NET no GitHub!");
+Console.WriteLine("🤖 Bem-vindo ao RevuNetAI - Agente de IA para revisão de código C# e .NET no GitHub!");
 
 // 4. Modo CLI (argumento direto): dotnet run -- <url>
 if (args.Length > 0)

@@ -7,7 +7,7 @@ using DocumentFormat.OpenXml;
 using DocumentFormat.OpenXml.Packaging;
 using DocumentFormat.OpenXml.Wordprocessing;
 
-namespace firstAgent;
+namespace RevuNetAI;
 
 public class DocxReportService
 {
@@ -99,7 +99,7 @@ public class DocxReportService
                     new TopBorder { Val = BorderValues.Single, Size = 4, Space = 6, Color = SoftBorderColor }),
                 new SpacingBetweenLines { Before = "120", After = "0" },
                 new Tabs(new TabStop { Val = TabStopValues.Right, Position = 9746 })),
-            CreateStyledRun("firstAgent  •  Revisão técnica gerada com Google Gemini", 16, MutedTextColor),
+            CreateStyledRun("RevuNetAI  •  Revisão técnica gerada com Google Gemini", 16, MutedTextColor),
             new Run(new TabChar()),
             CreateStyledRun("Página ", 16, MutedTextColor),
             new SimpleField(CreateStyledRun("1", 16, MutedTextColor)) { Instruction = " PAGE " },

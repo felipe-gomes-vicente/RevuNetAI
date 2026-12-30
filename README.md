@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 firstAgent
+# 🤖 RevuNetAI
 
 **An AI-powered C# / .NET code review agent integrated with Google Gemini**
 
@@ -17,11 +17,23 @@ Review any C# file on GitHub directly from your terminal — and export a **prof
 
 ---
 
-## 💡 What is `firstAgent`?
+## 💡 What is `RevuNetAI`?
 
-`firstAgent` is a console AI agent built with **C# / .NET 10** and the **Google Gemini API** that acts like a senior C#/.NET specialist reviewing code from GitHub repositories.
+`RevuNetAI` is a console AI agent built with **C# / .NET 10** and the **Google Gemini API** that acts like a specialist C#/.NET  reviewing code from GitHub repositories.
 
 Instead of vague or abstract feedback, every review delivers a **clear, friendly, and actionable report** covering modern .NET practices, architecture, maintainability, security, scalability, and operational readiness — complete with **exact locations**, **before/after code examples**, and a **prioritized action plan**.
+
+---
+
+## 🎬 Live Demo
+
+<div align="center">
+
+![RevuNetAI Demo](docs/RevuNetAI-demo.gif)
+
+**[▶️ Watch full video in Full HD (MP4)](docs/RevuNetAI-demo.mp4)** &nbsp;•&nbsp; **[📄 Download sample `.docx` report](docs/revisao-Program-demo.docx)**
+
+</div>
 
 ---
 
@@ -74,13 +86,13 @@ flowchart LR
 ## 📁 Project Structure
 
 ```text
-firstAgent/
+RevuNetAI/
 ├── Program.cs              # Entry point, DI container, configuration, interactive menu & CLI mode
 ├── GithubService.cs        # URL validation, raw URL conversion, and GitHub HTTP client
 ├── GeminiService.cs        # Google Gemini API client (x-goog-api-key) and structured prompt
 ├── DocxReportService.cs    # Markdown-to-DOCX generator with visual layout and styling
-├── firstAgent.csproj       # Target framework, UserSecretsId, and NuGet dependencies
-├── firstAgent.sln          # .NET solution file
+├── RevuNetAI.csproj        # Target framework, UserSecretsId, and NuGet dependencies
+├── RevuNetAI.sln           # .NET solution file
 ├── .env.example            # Template for environment variables (no real secrets)
 ├── README.md               # Documentation (English - primary)
 └── README.pt-BR.md         # Documentation (Portuguese - BR)
@@ -98,8 +110,8 @@ firstAgent/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/felipe-gomes-vicente/firstAgent.git
-cd firstAgent
+git clone https://github.com/felipe-gomes-vicente/RevuNetAI.git
+cd  RevuNetAI
 ```
 
 ### 2. Configure your API key and model

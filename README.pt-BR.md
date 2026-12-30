@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🤖 firstAgent
+# 🤖 RevuNetAI
 
 **Agente de IA em C# / .NET para revisão de código integrado ao Google Gemini**
 
@@ -17,11 +17,23 @@ Revise qualquer arquivo C# do GitHub direto pelo terminal — e exporte um **rel
 
 ---
 
-## 💡 O que é o `firstAgent`?
+## 💡 O que é o `RevuNetAI`?
 
-O **firstAgent** é um agente de IA via console desenvolvido em **C# / .NET 10** e integrado à **API do Google Gemini**, atuando como um especialista sênior em C#/.NET para revisar código de repositórios no GitHub.
+O **RevuNetAI** é um agente de IA via console desenvolvido em **C# / .NET 10** e integrado à **API do Google Gemini**, atuando como um especialista sênior em C#/.NET para revisar código de repositórios no GitHub.
 
 Em vez de sugestões vagas ou abstratas, cada revisão entrega um **feedback claro, amigável e acionável**, avaliando práticas modernas de .NET, arquitetura, manutenibilidade, segurança, escalabilidade e facilidade de implantação — com **localização exata**, **exemplos de antes/depois** e um **plano de ação priorizado**.
+
+---
+
+## 🎬 Demo
+
+<div align="center">
+
+![Demo do RevuNetAI](docs/RevuNetAI-demo.gif)
+
+**[▶️ Assistir vídeo completo em Full HD (MP4)](docs/RevuNetAI-demo.mp4)** &nbsp;•&nbsp; **[📄 Baixar relatório `.docx` de exemplo](docs/revisao-Program-demo.docx)**
+
+</div>
 
 ---
 
@@ -74,13 +86,13 @@ flowchart LR
 ## 📁 Estrutura do Projeto
 
 ```text
-firstAgent/
+RevuNetAI/
 ├── Program.cs              # Ponto de entrada, DI, configuração, menu interativo e modo CLI
 ├── GithubService.cs        # Validação de URL, conversão para raw e cliente HTTP do GitHub
 ├── GeminiService.cs        # Cliente da API Google Gemini (x-goog-api-key) e prompt estruturado
 ├── DocxReportService.cs    # Gerador Markdown -> DOCX com layout visual profissional
-├── firstAgent.csproj       # Framework alvo, UserSecretsId e dependências NuGet
-├── firstAgent.sln          # Arquivo de solução .NET
+├── RevuNetAI.csproj        # Framework alvo, UserSecretsId e dependências NuGet
+├── RevuNetAI.sln           # Arquivo de solução .NET
 ├── .env.example            # Modelo de variáveis de ambiente (sem chaves reais)
 ├── README.md               # Documentação (Inglês - principal)
 └── README.pt-BR.md         # Documentação (Português do Brasil)
@@ -98,8 +110,8 @@ firstAgent/
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/felipe-gomes-vicente/firstAgent.git
-cd firstAgent
+git clone https://github.com/felipe-gomes-vicente/RevuNetAI.git
+cd RevuNetAI
 ```
 
 ### 2. Configure sua chave de API e o modelo
